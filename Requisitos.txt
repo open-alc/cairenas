@@ -1,0 +1,106 @@
+##Orden##
+Hacer una web apta para móviles y ordenadores en HTML, CSS y JS. Esta web es para representar la Filà Caireñas de la comparsa Contrabandistas de San Vicente del Raspeig, de la fiestas patronales de Moros y Cristianos.
+Utilizar un diseño moderno y atractivo, con animaciones y transiciones suaves.
+Utilizar las imagenes de la carpeta "imagenes"
+Deben estar bien represnetadas 5 cuestiones:
+- La historia de la filà
+- Las componentes de la filà
+- Galeria de fotos y videos de cada año de las fiestas patronales y de eventos festivos
+- Premios obtenidos en las fiestas patronales.
+
+
+##Historias de usuario##
+- Como usuario, quiero poder ver la historia de la filà
+- Como usuario, quiero poder ver las componentes de la filà
+- Como usuario, quiero poder ver la galeria de fotos y videos de cada año de las fiestas patronales y de eventos festivos
+- Como usuario, quiero poder ver los premios obtenidos en las fiestas patronales.
+
+
+#Identidad visual##
+- colores corporativos: negro, blanco y rojo, con toques de dorado. Tambien verde oliva.
+- Logo de la filà: una mujer con abanico, caireles y calañés y manta contrabandista.
+
+
+##Estructura de la web##
+- Inicio
+- Historia
+- Componentes
+- Galeria
+- Premios
+
+##Componentes de la filà##
+- Nuria => Cabo de la Fila
+- Loli
+- Sandra
+- Amaparo
+- Luna
+- Sonia
+- Marian
+- Angela
+- Carla
+- Ainoha
+- Emma
+- Vero
+- Juani
+- Lianne
+- Nieves
+- Miriam
+
+
+
+##Historia e identidad##
+🌿 Origen de la comparsa Contrabandistas
+
+La comparsa Contrabandistas de San Vicente del Raspeig nace en 1976, en los inicios de las fiestas modernas de Moros y Cristianos del municipio. Desde entonces, ha sido una de las comparsas más representativas, inspirada en el mundo del bandolerismo andaluz, combinando elegancia, rebeldía y tradición.
+
+A los Contrabandistas les define un carácter muy marcado:
+
+el espíritu festero, siempre presentes en cada acto con entrega y pasión
+la pólvora, símbolo de fuerza, tradición y emoción en la fiesta
+la música y el desfile, vividos con intensidad y orgullo comparsista
+
+Todo ello convierte a la comparsa en una auténtica familia festera, donde cada escuadra aporta su esencia.
+
+💃 Nacimiento de la filà Caireñas (2002)
+
+En este ambiente de crecimiento y participación, en 2002 nace la filà Caireñas, aportando una nueva energía dentro de la comparsa. Su creación coincide con una etapa de consolidación y modernización, en la que el papel de la mujer ya es clave dentro de la fiesta.
+
+Desde el primer momento, Caireñas se define como una filà con identidad propia, formada por mujeres festeras con ganas de disfrutar, participar y dejar huella.
+
+🌹 Identidad y esencia de las Caireñas
+
+Si algo distingue a la filà Caireñas es su estilo inconfundible:
+
+✨ Toque femenino y sensual
+
+Las Caireñas aportan ese toque femenino, elegante y sensual de la mujer andaluza, inspirado en la estética contrabandista:
+
+detalles con caireles
+mantillas y adornos
+presencia cuidada y llena de personalidad
+
+Encarnan la imagen de la mujer contrabandista: fuerte, bella y con carácter.
+
+🎉 Alegría y actitud festera
+
+Son conocidas por su forma de vivir la fiesta:
+
+siempre alegres
+cercanas
+con una energía que se contagia
+
+En desfile, destacan por su ritmo, su complicidad y su manera de disfrutar cada paso.
+
+👯 Unión y tradición
+
+Desde su fundación, la filà ha estado compuesta por mujeres muy unidas, que han sabido mantener su esencia a lo largo de los años. Más que una escuadra, son un grupo de amigas que comparten tradición, fiesta y momentos inolvidables.
+
+🎊 Caireñas dentro de los Contrabandistas
+
+Dentro de la comparsa, las Caireñas representan:
+
+la evolución del papel femenino en la fiesta
+la elegancia del estilo contrabandista
+y el equilibrio entre tradición y frescura
+
+Aportan luz, color y carácter a cada acto, siendo una filà muy querida y reconocida.
